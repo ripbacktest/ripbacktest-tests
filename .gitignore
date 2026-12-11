@@ -1,0 +1,15 @@
+# Market data is not republished: see "Get the data" in README.md. Only the FRED T-bill file is part of the repository.
+rsi2/data_spy/*
+!rsi2/data_spy/README.md
+!rsi2/data_spy/dtb3_fred_raw.csv
+rsi2/data_qqq/*
+!rsi2/data_qqq/README.md
+rsi2/data_gdaxi/*
+!rsi2/data_gdaxi/README.md
+data_dax/
+
+# Outputs of your own runs: compare them with rsi2/published/ (node tools/compare_results.js)
+rsi2/rsy_out/
+rsi2/rqq_out/
+rsi2/rdx_out/
+rsi2/*_selftest_result.txt
